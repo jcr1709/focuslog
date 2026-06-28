@@ -16,4 +16,3 @@ summary as (
 )
 
 select * from summary
-
